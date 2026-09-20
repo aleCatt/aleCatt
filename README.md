@@ -3,7 +3,7 @@
   
   <h1><a href="https://github.com/aleCatt">Alessandro Cattaneo</a></h1>
   
-  <h3>Bachelor's Student @ <a href="https://www.uniroma1.it/en" target="_blank">Sapienza University of Rome</a></h3>
+  <h3>Msc Student @ <a href="https://www.tum.de/en/" target="_blank">Technical University of Munich</a></h3>
 
 
   <!-- Social Badges (Replace [Link] with your actual LinkedIn/Email) -->
