@@ -6,9 +6,9 @@
   <h3>Msc Student @ <a href="https://www.tum.de/en/" target="_blank">Technical University of Munich</a></h3>
 
 
-  <!-- Social Badges (Replace [Link] with your actual LinkedIn/Email) -->
+  <!-- Social Badges -->
   <p>
-    <a href="mailto:cattaneo.2087274@studenti.uniroma1.it">
+    <a href="mailto:alessandro.cattaneo@tum.de">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="https://linkedin.com/in/alessandro-cattaneo-aba7193aa">
